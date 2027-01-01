@@ -1,0 +1,1028 @@
+{
+ "version": 1,
+ "brands": [
+  {
+   "name": "Ridstar",
+   "category": "E-bike",
+   "models": [
+    "Q20",
+    "Q20 Lite",
+    "Q20 Pro",
+    "Q20 Luxe",
+    "Q50",
+    "Q50 Lite",
+    "H20",
+    "H20 Pro",
+    "H26 Pro",
+    "E26",
+    "E26 Pro",
+    "MN20",
+    "MN26",
+    "DC26",
+    "CR20",
+    "S29 Pro",
+    "FM001"
+   ]
+  },
+  {
+   "name": "Rayzeph",
+   "category": "E-bike",
+   "models": [
+    "C20",
+    "C20 Lite",
+    "C20 Pro",
+    "C20 Max",
+    "C20-S",
+    "C20 Lite-S",
+    "K20",
+    "K20 Lite",
+    "K20 Pro",
+    "H20",
+    "S29 Pro"
+   ]
+  },
+  {
+   "name": "Happyrun",
+   "category": "E-bike",
+   "models": [
+    "G300 Pro",
+    "G300 Pro 2.0",
+    "G300 SE Ultra",
+    "G100 Pro",
+    "G60",
+    "G60 Pro",
+    "G18 Pro",
+    "F18 2.0"
+   ]
+  },
+  {
+   "name": "VIPCOO",
+   "category": "E-bike",
+   "models": [
+    "H2",
+    "H3",
+    "ET1"
+   ]
+  },
+  {
+   "name": "Hidoes",
+   "category": "E-bike",
+   "models": [
+    "B6",
+    "B10",
+    "C8"
+   ]
+  },
+  {
+   "name": "Wired",
+   "category": "E-bike",
+   "models": [
+    "Freedom",
+    "Cruiser"
+   ]
+  },
+  {
+   "name": "Movcan",
+   "category": "E-bike",
+   "models": [
+    "V30",
+    "V30 Pro",
+    "V60"
+   ]
+  },
+  {
+   "name": "Qiolor",
+   "category": "E-bike",
+   "models": [
+    "Nova",
+    "Tiger JR",
+    "Tiger RL",
+    "Tiger Plus",
+    "Tiger RE"
+   ]
+  },
+  {
+   "name": "Eahora",
+   "category": "E-bike",
+   "models": [
+    "Romeo",
+    "Juliet",
+    "Ares"
+   ]
+  },
+  {
+   "name": "Euphree",
+   "category": "E-bike",
+   "models": [
+    "City Robin 3",
+    "Stellar Falcon 2",
+    "Cosmic Jay",
+    "Solar Sparrow"
+   ]
+  },
+  {
+   "name": "Puckipuppy",
+   "category": "E-bike",
+   "models": [
+    "Husky",
+    "Doberman",
+    "Dachshund",
+    "Dachshund Pro",
+    "Schnauzer",
+    "Schnauzer Plus",
+    "Poodle",
+    "Poodle Pro",
+    "Labrador",
+    "Labrador Pro",
+    "Boxer",
+    "Bulldog",
+    "Bulldog Pro",
+    "Corgi",
+    "Beagle 2",
+    "GoldenR Pro",
+    "Samoyed",
+    "Husky Etrike",
+    "Alaskan Etrike",
+    "Rottweiler Etrike"
+   ]
+  },
+  {
+   "name": "Wallke",
+   "category": "E-bike",
+   "models": [
+    "Titan X1"
+   ]
+  },
+  {
+   "name": "Ecotric",
+   "category": "E-bike",
+   "models": [
+    "Rocket",
+    "Hammer",
+    "Starfish",
+    "Blue Starfish"
+   ]
+  },
+  {
+   "name": "Philodo",
+   "category": "E-bike",
+   "models": [
+    "Falcon",
+    "Forester",
+    "Hunter",
+    "Traveller",
+    "StarX",
+    "H7 Pro",
+    "H7 Ultra",
+    "H8",
+    "T1"
+   ]
+  },
+  {
+   "name": "Jansno",
+   "category": "E-bike",
+   "models": [
+    "X50",
+    "X60",
+    "X90"
+   ]
+  },
+  {
+   "name": "Freesky",
+   "category": "E-bike",
+   "models": [
+    "Ranger Plus M-540E",
+    "Ranger Air M-540E",
+    "Warrior Pro M-530E",
+    "Alaska Pro M-520E",
+    "Wild Cat Ultra A-340E",
+    "Rocky Pro A-320E",
+    "Eurostar Turbo M-410E",
+    "Swift Horse Ultra X-6E",
+    "Cheetah MT-380"
+   ]
+  },
+  {
+   "name": "Duotts",
+   "category": "E-bike",
+   "models": [
+    "C29",
+    "C29 Pro",
+    "C29 Max",
+    "C29 Lite",
+    "C29-K",
+    "S26",
+    "F26",
+    "F26 Lite",
+    "F20",
+    "N26",
+    "E26",
+    "E29",
+    "C09",
+    "X20",
+    "Z20"
+   ]
+  },
+  {
+   "name": "Samebike",
+   "category": "E-bike",
+   "models": [
+    "CY20",
+    "CY20 Pro",
+    "CY26",
+    "M20",
+    "M20-III",
+    "RS-A01",
+    "RS-A01 Plus",
+    "RS-A01 Pro",
+    "RS-A02 Plus",
+    "RS-A02 Pro",
+    "RS-A07",
+    "LOTDM200-II",
+    "20LVXD30-II",
+    "XD26-II",
+    "C05 Pro",
+    "Voyager"
+   ]
+  },
+  {
+   "name": "Shengmilo",
+   "category": "E-bike",
+   "models": [
+    "MX02S",
+    "MX03",
+    "MX04",
+    "MX05",
+    "S26",
+    "S600",
+    "M90"
+   ]
+  },
+  {
+   "name": "Lankeleisi",
+   "category": "E-bike",
+   "models": [
+    "XT750 Plus",
+    "XT750 Sports",
+    "X3000 Plus-UP",
+    "X3000 Max",
+    "X2000 Max",
+    "MG740 Plus",
+    "MG800 Max",
+    "MG600 Plus",
+    "RV800 Plus",
+    "MX600 Pro",
+    "RX600 Pro",
+    "ES500 Pro",
+    "G650",
+    "G660",
+    "GT800",
+    "XC4000",
+    "KETT-8",
+    "Golf-X",
+    "Wombat-1",
+    "X-Black Knight"
+   ]
+  },
+  {
+   "name": "Dukawey",
+   "category": "E-bike",
+   "models": [
+    "DM530",
+    "Silvertip8",
+    "BST-6"
+   ]
+  },
+  {
+   "name": "PVY",
+   "category": "E-bike",
+   "models": [
+    "Z20 Pro",
+    "Libon"
+   ]
+  },
+  {
+   "name": "Himo",
+   "category": "E-bike",
+   "models": [
+    "Z16",
+    "Z20",
+    "C26"
+   ]
+  },
+  {
+   "name": "Vitilan",
+   "category": "E-bike",
+   "models": [
+    "I7 Pro",
+    "V3",
+    "U7",
+    "T7"
+   ]
+  },
+  {
+   "name": "Magicycle",
+   "category": "E-bike",
+   "models": [
+    "Cruiser",
+    "Cruiser Pro",
+    "Ocelot Pro",
+    "Deer",
+    "Deer 2.0",
+    "Jaguarundi",
+    "Jaguarundi 2.0",
+    "CT-1"
+   ]
+  },
+  {
+   "name": "Mihogo",
+   "category": "E-bike",
+   "models": [
+    "One",
+    "Air",
+    "NX"
+   ]
+  },
+  {
+   "name": "Haoqi",
+   "category": "E-bike",
+   "models": [
+    "Leopard Pro",
+    "Cheetah 2.0",
+    "Eagle",
+    "Antelope",
+    "Antelope Pro",
+    "Rhino 2.0",
+    "Squirrel",
+    "Camel"
+   ]
+  },
+  {
+   "name": "Hovsco",
+   "category": "E-bike",
+   "models": [
+    "HovAlpha",
+    "HovBeta",
+    "HovRanger",
+    "HovScout",
+    "HovCart",
+    "HovGtrs",
+    "Porto Max"
+   ]
+  },
+  {
+   "name": "Denago",
+   "category": "E-bike",
+   "models": [
+    "City",
+    "Commute",
+    "Cruiser",
+    "Fat Tire",
+    "Fat Tire 2",
+    "Folding",
+    "Folding 2",
+    "Trike",
+    "Trike 2",
+    "Tourer",
+    "Hi Roller"
+   ]
+  },
+  {
+   "name": "Velowave",
+   "category": "E-bike",
+   "models": [
+    "Ranger",
+    "Ranger 2.0",
+    "Ranger 3.0",
+    "Ranger Step-Thru 3.0",
+    "Grace 2.0",
+    "Pony",
+    "Prado S",
+    "Swift M",
+    "Breeze T",
+    "Brawny XM",
+    "Forest XM",
+    "Forest SM"
+   ]
+  },
+  {
+   "name": "Magnum",
+   "category": "E-bike",
+   "models": [
+    "Pathfinder",
+    "Pathfinder 2.0",
+    "Pathfinder T",
+    "Peak 2.0",
+    "Cosmo 2.0",
+    "Cosmo 2.0 T",
+    "Cosmo X",
+    "Low Rider 1.0",
+    "Low Rider 2.0",
+    "Ranger 1.0",
+    "Cruiser 1.0",
+    "Premium 3",
+    "Metro S",
+    "Navigator S",
+    "Edge",
+    "Melody",
+    "Bliss",
+    "Wave"
+   ]
+  },
+  {
+   "name": "Buzz",
+   "category": "E-bike",
+   "models": [
+    "Centris",
+    "Cerana",
+    "Charter F"
+   ]
+  },
+  {
+   "name": "Surface 604",
+   "category": "E-bike",
+   "models": [
+    "Rook",
+    "Colt",
+    "Boar",
+    "Shred",
+    "Twist",
+    "Werk"
+   ]
+  },
+  {
+   "name": "DYU",
+   "category": "E-bike",
+   "models": [
+    "A5F",
+    "C6",
+    "C9",
+    "D3S",
+    "T1",
+    "SP1",
+    "M20",
+    "M26",
+    "UX",
+    "CampX"
+   ]
+  },
+  {
+   "name": "Kingbull",
+   "category": "E-bike",
+   "models": [
+    "Hunter 2.0S",
+    "Discover 2.0",
+    "Ranger",
+    "Voyager 2.0",
+    "Rover 2.0",
+    "Literider 2.0",
+    "Expedition",
+    "Trekker",
+    "Jumper Go",
+    "Verve"
+   ]
+  },
+  {
+   "name": "Mooncool",
+   "category": "E-bike",
+   "models": [
+    "TK1",
+    "TK1 Folding",
+    "TK2",
+    "TK2 Pro",
+    "TK Pro",
+    "FT1",
+    "KD1",
+    "CD1",
+    "Pop"
+   ]
+  },
+  {
+   "name": "Burchda",
+   "category": "E-bike",
+   "models": [
+    "R3",
+    "R5",
+    "R5 Pro",
+    "R7 Pro",
+    "R8S Pro",
+    "R8V",
+    "RX02",
+    "RX26",
+    "RX80",
+    "U8",
+    "HC26",
+    "AZ20",
+    "B27",
+    "C35",
+    "T1",
+    "Y3"
+   ]
+  },
+  {
+   "name": "Fucare",
+   "category": "E-bike",
+   "models": [
+    "Gemini",
+    "Gemini X",
+    "Gemini Sport",
+    "Scorpio",
+    "Scorpio Sport",
+    "Libra"
+   ]
+  },
+  {
+   "name": "Ancheer",
+   "category": "E-bike",
+   "models": [
+    "Hummer",
+    "Swan",
+    "Rover L",
+    "Rover H",
+    "StreetRider",
+    "Sunshine",
+    "Fawn",
+    "Gladiator Pro"
+   ]
+  },
+  {
+   "name": "Cycrown",
+   "category": "E-bike",
+   "models": [
+    "CycRun 2.0",
+    "CycHunter 2.0",
+    "MotoX 1",
+    "MotoX 2",
+    "MotoX 2 Pro",
+    "Evo",
+    "R8 Pro",
+    "Urban X",
+    "Nomad Pro",
+    "Roma",
+    "Dremax",
+    "Run Mini"
+   ]
+  },
+  {
+   "name": "isinwheel",
+   "category": "E-bike",
+   "models": [
+    "U7S",
+    "M10 Plus",
+    "M60",
+    "Monster",
+    "Monster Pro",
+    "Ucargo",
+    "Flow"
+   ]
+  },
+  {
+   "name": "Vvolt",
+   "category": "E-bike",
+   "models": [
+    "Alpha",
+    "Alpha II",
+    "Alpha S",
+    "Alpha 2.1",
+    "Centauri",
+    "Centauri II",
+    "Centauri S",
+    "Centauri SE",
+    "Sirius",
+    "Slice Lite"
+   ]
+  },
+  {
+   "name": "Biktrix",
+   "category": "E-bike",
+   "models": [
+    "Juggernaut Classic Duo",
+    "Juggernaut Hub Duo",
+    "Juggernaut Hub Duo Pro",
+    "Juggernaut Ultra Duo",
+    "Juggernaut Ultra Duo 2",
+    "Juggernaut Ultra Duo Pro",
+    "Juggernaut Ultra FS Pro",
+    "Juggernaut XD",
+    "Juggernaut XD Duo",
+    "Juggernaut Lite",
+    "RogueHawk FS",
+    "Stunner",
+    "Stunner Lite",
+    "Swift CVT",
+    "Swift CVT 2",
+    "Swift Max",
+    "Monte Capro Ultra",
+    "Monte Capro Lite",
+    "Kutty LT 3",
+    "Moto Volt 60",
+    "Moto Volt 72"
+   ]
+  },
+  {
+   "name": "Maxfoot",
+   "category": "E-bike",
+   "models": [
+    "MF-25",
+    "MF-30",
+    "MF-31",
+    "MF-32",
+    "MF-33",
+    "MF-35"
+   ]
+  },
+  {
+   "name": "Rayvolt",
+   "category": "E-bike",
+   "models": [
+    "Cruzer",
+    "Beachin",
+    "Trixie",
+    "Torino",
+    "Ringo",
+    "Clubman",
+    "Ambassador"
+   ]
+  },
+  {
+   "name": "Nireeka",
+   "category": "E-bike",
+   "models": [
+    "Prime",
+    "Prime S",
+    "Mega",
+    "Revenant",
+    "Nyx",
+    "Swift S1",
+    "Swift S1 Ultra",
+    "Spectrx",
+    "Spectrx Plus",
+    "Tinytrail K1",
+    "Junior J1"
+   ]
+  },
+  {
+   "name": "Coast Cycles",
+   "category": "E-bike",
+   "models": [
+    "Buzzraw X",
+    "Buzzraw Classic",
+    "Buzzraw Pro",
+    "Quinn"
+   ]
+  },
+  {
+   "name": "Batch",
+   "category": "E-bike",
+   "models": [
+    "eAB.1",
+    "eAF.1",
+    "eCB.1",
+    "eCB.3",
+    "eCBc.1",
+    "eCBc.3",
+    "eFT.3",
+    "eKLR.1"
+   ]
+  },
+  {
+   "name": "Caofen",
+   "category": "E-moto",
+   "models": [
+    "F80"
+   ]
+  },
+  {
+   "name": "Bajaj",
+   "category": "E-moto",
+   "models": [
+    "Chetak"
+   ]
+  },
+  {
+   "name": "TVS",
+   "category": "E-moto",
+   "models": [
+    "iQube",
+    "iQube S",
+    "iQube ST",
+    "X"
+   ]
+  },
+  {
+   "name": "Savic",
+   "category": "E-moto",
+   "models": [
+    "C-Series"
+   ]
+  },
+  {
+   "name": "Ausom",
+   "category": "Scooter",
+   "models": [
+    "Gosoul 2",
+    "Gosoul 2 Pro",
+    "Gallop",
+    "F1 Max",
+    "K20 Pro",
+    "L1",
+    "L2 Max",
+    "DT2 Pro",
+    "SR1"
+   ]
+  },
+  {
+   "name": "isinwheel",
+   "category": "Scooter",
+   "models": [
+    "S3 Max",
+    "S9 Max",
+    "H7",
+    "H7 Pro",
+    "GT1",
+    "GT2 Pro",
+    "GT4",
+    "R6 Pro",
+    "V10 Pro",
+    "A12",
+    "MK1"
+   ]
+  },
+  {
+   "name": "Circooter",
+   "category": "Scooter",
+   "models": [
+    "Landturbo",
+    "Landturbo Pro",
+    "Landturbo Ultra",
+    "Raptor Pro",
+    "Transio Pro",
+    "Lume"
+   ]
+  },
+  {
+   "name": "Joyor",
+   "category": "Scooter",
+   "models": [
+    "T6E",
+    "T6E Pro",
+    "T12",
+    "T12 Ultra",
+    "S5 Pro",
+    "S8-S-Z",
+    "E6-S"
+   ]
+  },
+  {
+   "name": "Yume",
+   "category": "Scooter",
+   "models": [
+    "X11+",
+    "Raptor",
+    "Raptor 2",
+    "Hawk",
+    "Predator",
+    "Xtron"
+   ]
+  },
+  {
+   "name": "ANGWATT",
+   "category": "Scooter",
+   "models": [
+    "X1 2.0",
+    "X1 Max",
+    "T1 3.0",
+    "T1 Max",
+    "F1",
+    "F1 Max",
+    "C1 2.0",
+    "C1 Pro",
+    "C1 Max",
+    "CS1",
+    "CS1 Pro"
+   ]
+  },
+  {
+   "name": "iENYRID",
+   "category": "Scooter",
+   "models": [
+    "ES1",
+    "M4 Pro S+",
+    "M4 Pro S+ Max"
+   ]
+  },
+  {
+   "name": "Leoout",
+   "category": "Scooter",
+   "models": [
+    "T85",
+    "T88N"
+   ]
+  },
+  {
+   "name": "Gyroor",
+   "category": "Scooter",
+   "models": [
+    "C1",
+    "C1S",
+    "C1 Plus",
+    "C1 Pro",
+    "H30 Max",
+    "H40"
+   ]
+  },
+  {
+   "name": "Nanrobot",
+   "category": "Scooter",
+   "models": [
+    "D4+",
+    "D6+",
+    "D6+ Max",
+    "LS7+",
+    "RS4",
+    "N6",
+    "X4",
+    "C1",
+    "C1 Pro",
+    "G3",
+    "G4",
+    "R6",
+    "W2",
+    "M5",
+    "GT-R"
+   ]
+  },
+  {
+   "name": "OOTD",
+   "category": "Scooter",
+   "models": [
+    "SR1",
+    "D99"
+   ]
+  },
+  {
+   "name": "Solé",
+   "category": "Pedal bike",
+   "models": [
+    "The Step Through Coastal Cruiser",
+    "The Coastal Cruiser",
+    "The Dutch Step Through",
+    "The Three Speed City Cruiser",
+    "The All-Terrain",
+    "The Bixby",
+    "The Rooster",
+    "The Almond Blossom"
+   ]
+  },
+  {
+   "name": "Pure Cycles",
+   "category": "Pedal bike",
+   "models": [
+    "Original",
+    "Coaster",
+    "City Classic 3-Speed",
+    "City Classic 8-Speed",
+    "City Step-Through 3-Speed",
+    "City Step-Through 8-Speed",
+    "Adventure AL"
+   ]
+  },
+  {
+   "name": "Brooklyn",
+   "category": "Pedal bike",
+   "models": [
+    "Bedford 3",
+    "Bedford 8",
+    "Driggs 3",
+    "Driggs 8",
+    "Driggs 8i Disc",
+    "Franklin 3",
+    "Franklin 8",
+    "Willow 3",
+    "Willow 8i Disc",
+    "Lorimer",
+    "Roebling",
+    "Wythe",
+    "Brighton 7"
+   ]
+  },
+  {
+   "name": "Tommaso",
+   "category": "Pedal bike",
+   "models": [
+    "Imola",
+    "Forza",
+    "Forcella",
+    "Monza",
+    "Sentiero",
+    "Siena",
+    "Sterrata",
+    "Sorrento",
+    "La Forma"
+   ]
+  },
+  {
+   "name": "Batch",
+   "category": "Pedal bike",
+   "models": [
+    "CB.1",
+    "SB.1",
+    "HS.1",
+    "BB.1",
+    "KB.12",
+    "KB.16",
+    "KB.20",
+    "GB.1",
+    "GB.2"
+   ]
+  },
+  {
+   "name": "Kent",
+   "category": "Pedal bike",
+   "models": [
+    "GZR 700",
+    "Front Runner",
+    "Crosstour",
+    "Retro",
+    "Vitesse"
+   ]
+  },
+  {
+   "name": "Viribus",
+   "category": "Pedal bike",
+   "models": [
+    "FC1",
+    "FC2",
+    "TG1",
+    "TG1 Plus",
+    "TG1 Pro",
+    "ST1",
+    "BZ1"
+   ]
+  },
+  {
+   "name": "Batch",
+   "category": "Mountain bike",
+   "models": [
+    "MB.1",
+    "MB.2"
+   ]
+  },
+  {
+   "name": "Kent",
+   "category": "Mountain bike",
+   "models": [
+    "MTX",
+    "Ryu",
+    "Jiro"
+   ]
+  },
+  {
+   "name": "Tommaso",
+   "category": "Mountain bike",
+   "models": [
+    "Gran Sasso"
+   ]
+  },
+  {
+   "name": "Collective Bikes",
+   "category": "Mountain bike",
+   "models": [
+    "C100",
+    "C100 Pro",
+    "LH1"
+   ]
+  },
+  {
+   "name": "Collective Bikes",
+   "category": "BMX",
+   "models": [
+    "C1",
+    "C3",
+    "CS-Pro",
+    "RT1"
+   ]
+  },
+  {
+   "name": "Troxus",
+   "category": "E-bike",
+   "models": [
+    "Explorer Plus",
+    "Lynx 2-Up",
+    "Lynx Cargo",
+    "Lynx Folding",
+    "Lynx Plus",
+    "Skyhopper",
+    "Trax LT",
+    "Trax Mid-Drive",
+    "Trax Plus",
+    "Trax Sport",
+    "Trax SUV",
+    "Trax Whim",
+    "T-XC",
+    "T-Rex",
+    "Vulcanus"
+   ]
+  }
+ ]
+}
