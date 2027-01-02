@@ -20,7 +20,7 @@
 </ul>
 <h2>What stays private to you</h2>
 <p><b>Garage and rides.</b> Your bikes, rides, routes, photos, service records and settings are saved on your iPhone. Sync is on by default and keeps an encrypted copy so you can sign in on another iPhone. With Apple or Google sign-in, that copy is in your own iCloud. With a Rotorift username, it’s in our online database and is encrypted on your iPhone first, so we can’t read it. You can turn sync off in Settings.</p>
-<p><b>Sign-in.</b> For a Rotorift username we store the username and a hashed sign-in key, never your password. Apple or Google handles its own sign-in and gives the app an account identifier. Google sign-in also gives the app your name and basic profile, but not your email address. Face ID and Touch ID results stay on your iPhone.</p>
+<p><b>Sign-in.</b> For a Rotorift username we store the username and a hashed sign-in key, never your password. If you add an email to sign in with, we store only a one-way code of it, so we can’t read it or write to you. Apple or Google handles its own sign-in and gives the app an account identifier. Google sign-in also gives the app your name and basic profile, but not your email address. Face ID and Touch ID results stay on your iPhone.</p>
 <p><b>Rotorift AI.</b> Questions and route descriptions are handled on your iPhone.</p>
 <h2>Location</h2>
 <ul>
@@ -35,10 +35,16 @@
 <h2>What other people can see</h2>
 <p>Posts, photo stories, comments, likes, follows, friend connections, your public profile, build cards and public meets are public. They’re stored in Apple’s CloudKit and linked to an identifier for your iCloud account in this app. Photos and videos lose their location and camera details before they’re posted. Anyone can watch a public video. Deleting the post deletes the video. Public or not, stories leave the app after 24 hours, and yours are deleted from storage the next time you open Share. Hosting a public meet shows the place and time you choose.</p>
 <p><b>Friends only.</b> You can share a post, a story or your profile with friends only. Friends-only posts, stories, comments and profiles are encrypted on your iPhone, and only friends you have now can open them. Others can still tell that your account shared something, when, and who liked or commented on it, but not what it says or shows. If you report one, its words are sent to us with the report. Removing or blocking a friend closes your recent ones to them, but they may have kept a copy.</p>
-<p><b>Crews.</b> A crew’s name, tag, crest, description, home area and list of riders are public. Joining or asking to join one links your username to it. Invitations you send are stored with the crew. Leaving removes your membership, and a captain can delete the crew.</p>
+<p><b>Social links.</b> If you add your names on other apps, you choose who sees them: everyone or only your friends. Ones for friends only are encrypted on your iPhone first.</p>
+<p><b>Crews.</b> A crew’s name, tag, crest, description, home area and list of riders are public. Joining or asking to join one links your username to it. Roles and crew updates are public too. Invitations you send are stored with the crew. Leaving removes your membership, and a captain can delete the crew.</p>
 <p><b>Leaderboards.</b> These are off until you join. If you do, everyone can see your username, level, XP, total distance and number of days ridden, for this month and all time. Rides, routes, speeds and places are never included. Leaving the leaderboards deletes your totals from them.</p>
 <h2>Messages</h2>
 <p>Messages are encrypted on your iPhone, so only the people in the chat can read them. That includes group chats. Everyone in a group can see its name and who else is in it, but we can’t. We hold the scrambled text and the time, without names, for up to 90 days or the newest 500 messages in a chat. If you report a message, its text is sent to us with the report.</p>
+<p>Photos, videos and rides you send in a chat are encrypted on your iPhone and stored in Apple’s CloudKit. Only people in the chat can open them.</p>
+<h2>Notifications</h2>
+<p>These are off until you turn them on. iCloud watches for the things you pick and Apple sends the alert. To alert someone about a message, invitation or call, your iPhone saves a scrambled code and the time in CloudKit. It doesn’t show what was sent or who it’s for. Your choices of who can alert you are kept in your garage.</p>
+<h2>Calls</h2>
+<p>If you add a phone number or email for calls, it’s encrypted on your iPhone and only your friends in Rotorift can see it. Calling someone sends it to them in your chat. The call itself happens in FaceTime or Phone. Nicknames you give people stay in your garage.</p>
 <h2>Email updates</h2>
 <p>If you sign up, we store your email address and the topics you picked until you unsubscribe. Unconfirmed addresses are deleted after about a week.</p>
 <h2>Purchases</h2>
